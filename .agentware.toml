@@ -1,0 +1,4 @@
+track = "browser-agent"
+name = "BrowseWalker"
+pitch = "A QA engineer that tests your signup, login and checkout on a schedule, tells real bugs from flaky ones, and stops itself the moment anything looks hostile."
+license = "Apache-2.0"

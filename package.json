@@ -1,0 +1,34 @@
+{
+  "name": "browsewalker-monorepo",
+  "private": true,
+  "version": "0.2.0",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "workspaces": [
+    "packages/agent",
+    "dashboard",
+    "demo-sites/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run build --silent -w packages/agent && vitest run",
+    "lint": "eslint .",
+    "doctor": "node scripts/doctor.mjs",
+    "secrets": "node scripts/secret-scan.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@types/node": "^22.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^17.14.0",
+    "typescript": "^5.6.0",
+    "typescript-eslint": "^8.0.0",
+    "vitest": "^2.1.0"
+  },
+  "overrides": {
+    "rollup": "4.28.1"
+  }
+}

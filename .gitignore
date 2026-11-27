@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.loop-logs/
+# The kill-switch file only (anchored: a bare KILL also matched dashboard/app/api/kill/ on case-insensitive Windows).
+/KILL
+/traces/KILL
+*.sqlite
+.next/
+*.sqlite-*
+next-env.d.ts
+*.tgz

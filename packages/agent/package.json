@@ -1,0 +1,45 @@
+{
+  "name": "browsewalker",
+  "version": "0.2.0",
+  "description": "Unattended browser agent that checks your critical flows through the UI, classifies failures and stops itself when a page looks hostile.",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "bin": {
+    "browsewalker": "dist/cli.js"
+  },
+  "exports": {
+    "./killfile": {
+      "types": "./dist/killfile.d.ts",
+      "default": "./dist/killfile.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc --noEmit -p tsconfig.json && tsup"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.107",
+    "@ai-sdk/openai": "^4.0.122",
+    "@octokit/rest": "^21.1.1",
+    "adm-zip": "^0.5.18",
+    "ai": "^7.0.179",
+    "ajv": "^8.20.0",
+    "commander": "^12.1.0",
+    "playwright": "1.49.1",
+    "yaml": "^2.6.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.8",
+    "tsup": "^8.5.1"
+  }
+}

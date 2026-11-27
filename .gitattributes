@@ -1,0 +1,6 @@
+# Keep LF everywhere, also on Windows checkouts: shell scripts and Dockerfiles break with CRLF,
+# and identical bytes keep Docker build caches valid across clones.
+* text=auto eol=lf
+*.png binary
+*.zip binary
+*.jpg binary

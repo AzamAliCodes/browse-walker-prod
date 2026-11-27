@@ -1,0 +1,13 @@
+# Never ship host builds, secrets or run output into images.
+**/node_modules
+**/dist
+**/.next
+.git
+.env
+traces
+reports
+/KILL
+/traces/KILL
+*.sqlite
+*.sqlite-*
+.loop-logs
