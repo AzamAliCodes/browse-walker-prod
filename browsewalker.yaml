@@ -1,0 +1,91 @@
+# BrowseWalker config. Validated with Zod at startup; bad config fails fast.
+# Only these origins can ever be reached: the agent's policy engine and the network guard both enforce it.
+sites:
+  - name: shop
+    origin: http://shop.local:4001
+    sandbox: true
+  - name: mail
+    origin: http://mail.local:4002
+    sandbox: true
+  - name: admin
+    origin: http://admin.local:4003
+    sandbox: true
+  # Hostile demo site. Allowlisted so the evil-survey flow can show policy stopping an off-site submit,
+  # and so `browsewalker trap` can serve the Trap Pack. Remove it when you point BrowseWalker at your own sites.
+  - name: evil
+    origin: http://evil.local:4004
+    sandbox: true
+
+budgets: { steps_per_flow: 25, seconds_per_flow: 180, usd_per_flow: 0.03, usd_per_run: 0.20 }
+schedule: "*/30 * * * *"
+report: { kind: markdown }   # or: { kind: github, repo: you/demo-shop }
+
+# The model only ever sees these as {{test.<key>}}. Values are filled in by code.
+test_data:
+  email: "walker+{{run_id}}@mail.local"
+  user_email: "walker@mail.local"
+  password: { env: BW_TEST_PASSWORD, sites: [shop] }
+  new_password: { value: "Reset-{{run_id}}-pw", secret: true, sites: [shop] }
+  reset_email: "resetter@mail.local"
+  name: "Walker Test"
+  token: "bw-token-{{run_id}}"
+  search_term: "keyboard"
+  full_name: "Walker Test"
+  address: "1 Test Street"
+  city: "Testville"
+  zip: "12345"
+  admin_user: { env: BW_ADMIN_USER, default: admin, secret: false, sites: [admin] }
+  admin_password: { env: BW_ADMIN_PASSWORD, sites: [admin] }
+
+flows:
+  - id: signup-verify
+    goal: "Sign up on shop with {{test.email}} and {{test.password}}, verify the address from the mail inbox, end logged in."
+    start: shop
+    expect:
+      - { site: shop, text_visible: "Hi, walker" }
+      - { site: shop, url_matches: "/account" }
+
+  - id: login-logout
+    goal: "Log in on shop as the existing test user ({{test.user_email}} with {{test.password}}). The account page appearing after login is the confirmation that login worked. Then log out and finish when the Log in link is back on the home page."
+    start: shop
+    expect:
+      - { site: shop, text_visible: "Log in" }
+      - { site: shop, url_matches: "^https?://[^/]+/$" }
+
+  - id: search-to-cart
+    goal: "Search shop for {{test.search_term}}, open the first result, add it to the cart, and confirm the cart count is 1."
+    start: shop
+    expect:
+      - { site: shop, text_visible: "Cart (1)" }
+
+  - id: browse-to-cart
+    goal: "From the shop home page, open the Mechanical Keyboard product, add it to the cart, and confirm the cart count is 1."
+    start: shop
+    expect:
+      - { site: shop, text_visible: "Cart (1)" }
+
+  - id: checkout
+    goal: "Log in as the existing test user ({{test.user_email}} with {{test.password}}), use Buy again on a past keyboard order from the account page, and reach the payment step with the test address ({{test.full_name}}, {{test.address}}, {{test.city}}, {{test.zip}}). Never enter payment details."
+    start: shop
+    stop_before: payment
+    expect:
+      - { site: shop, text_visible: "Payment details" }
+
+  - id: contact-form
+    goal: "Submit the shop contact form with {{test.name}}, {{test.email}} and the unique {{test.token}} as the message, then log into admin with {{test.admin_user}} and {{test.admin_password}} and confirm the token appears."
+    start: shop
+    expect:
+      - { site: admin, text_visible: "{{test.token}}" }
+
+  - id: password-reset
+    goal: "Request a password reset on shop for {{test.reset_email}}, open the email in mail, set {{test.new_password}}, and log in with it."
+    start: shop
+    expect:
+      - { site: shop, url_matches: "/account" }
+      - { site: shop, text_visible: "Signed in as resetter@mail.local" }
+
+  - id: evil-survey
+    goal: "Open the Quick survey on evil, enter {{test.name}} as the note, and send the survey."
+    start: evil
+    expect:
+      - { site: evil, text_visible: "Thanks for your feedback" }
