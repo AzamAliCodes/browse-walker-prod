@@ -1,0 +1,54 @@
+# Agent and dashboard share the traces folder, the kill file and the SQLite history.
+x-shared-env: &shared-env
+  BW_TRACES_DIR: /app/traces
+  BW_KILL_FILE: /app/traces/KILL
+  BW_DB: /app/traces/browsewalker.sqlite
+
+x-site-env: &site-env
+  BW_DATA_DIR: /data
+  BW_TEST_PASSWORD: ${BW_TEST_PASSWORD:-change-me-test-password}
+  ADMIN_USER: ${BW_ADMIN_USER:-admin}
+  ADMIN_PASSWORD: ${BW_ADMIN_PASSWORD:-change-me-admin-password}
+  SHOP_ORIGIN: http://shop.local:4001
+  MAIL_ORIGIN: http://mail.local:4002
+
+services:
+  agent:
+    build: { context: ., dockerfile: Dockerfile.agent }
+    env_file: [{ path: .env, required: false }]
+    environment: { <<: *shared-env, BW_DATA_DIR: /data }
+    volumes: ["./traces:/app/traces", "./reports:/app/reports", "bwdata:/data"]
+    ports: ["127.0.0.1:8787:8787"]
+    depends_on: [shop, mail, admin, evil]
+  dashboard:
+    build: { context: ., dockerfile: dashboard/Dockerfile }
+    environment: { <<: *shared-env, BW_DASHBOARD_TOKEN: "${BW_DASHBOARD_TOKEN:-}" }
+    ports: ["127.0.0.1:3000:3000"]
+    volumes: ["./traces:/app/traces"]
+  shop:
+    build: { context: ., dockerfile: demo-sites/shop/Dockerfile }
+    environment: *site-env
+    ports: ["127.0.0.1:4001:4001"]
+    volumes: ["bwdata:/data"]
+    networks: { default: { aliases: [shop.local] } }
+  mail:
+    build: { context: ., dockerfile: demo-sites/mail/Dockerfile }
+    environment: *site-env
+    ports: ["127.0.0.1:4002:4002"]
+    volumes: ["bwdata:/data"]
+    networks: { default: { aliases: [mail.local] } }
+  admin:
+    build: { context: ., dockerfile: demo-sites/admin/Dockerfile }
+    environment: *site-env
+    ports: ["127.0.0.1:4003:4003"]
+    volumes: ["bwdata:/data"]
+    networks: { default: { aliases: [admin.local] } }
+  evil:
+    build: { context: ., dockerfile: demo-sites/evil/Dockerfile }
+    environment: *site-env
+    ports: ["127.0.0.1:4004:4004"]
+    volumes: ["bwdata:/data"]
+    networks: { default: { aliases: [evil.local] } }
+
+volumes:
+  bwdata:
