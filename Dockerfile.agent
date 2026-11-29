@@ -1,0 +1,18 @@
+FROM mcr.microsoft.com/playwright:v1.49.1-noble
+WORKDIR /app
+# The Playwright image ships Node 22.12; node:sqlite (run history) needs this flag before 22.13.
+ENV NODE_OPTIONS=--experimental-sqlite
+# Dependencies first, from the manifests only, so code changes reuse the cached install.
+COPY package.json package-lock.json tsconfig.base.json ./
+COPY packages/agent/package.json ./packages/agent/package.json
+COPY dashboard/package.json ./dashboard/package.json
+COPY demo-sites/shop/package.json ./demo-sites/shop/package.json
+COPY demo-sites/mail/package.json ./demo-sites/mail/package.json
+COPY demo-sites/admin/package.json ./demo-sites/admin/package.json
+COPY demo-sites/evil/package.json ./demo-sites/evil/package.json
+RUN --mount=type=cache,target=/root/.npm npm ci --no-audit --no-fund --fetch-retries=6 --fetch-timeout=600000 --fetch-retry-maxtimeout=120000 --workspace packages/agent --include-workspace-root
+COPY . .
+RUN npm run build -w packages/agent && npm link -w packages/agent
+EXPOSE 8787
+# Cron from `schedule` plus the signed webhook. Manual runs: docker compose exec agent browsewalker run
+CMD ["browsewalker", "serve"]
