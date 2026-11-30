@@ -1,0 +1,8 @@
+{
+  "reason": "Filling the Email field with the test email; the Name field is already filled and the Gaming Mouse price noted from the home page is $39.",
+  "action": {
+    "tool": "fill",
+    "ref": "e7",
+    "value": "{{test.email}}"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "reason": "Start login by opening the Log in link on the shop home page.",
+  "action": {
+    "tool": "click",
+    "ref": "e3"
+  }
+}

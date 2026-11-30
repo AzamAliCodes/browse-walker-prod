@@ -1,0 +1,8 @@
+{
+  "reason": "Goal steps are complete and the cart header shows \"Cart (1)\".",
+  "action": {
+    "tool": "done",
+    "status": "pass",
+    "summary": "Searched for {{test.search_term}}, opened the first result (Mechanical Keyboard), added it to the cart, and confirmed the cart shows \"Cart (1)\" on the shop page."
+  }
+}

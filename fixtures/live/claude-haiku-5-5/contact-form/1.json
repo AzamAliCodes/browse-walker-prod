@@ -1,0 +1,7 @@
+{
+  "reason": "Open the shop Contact page to find the contact form.",
+  "action": {
+    "tool": "click",
+    "ref": "e5"
+  }
+}

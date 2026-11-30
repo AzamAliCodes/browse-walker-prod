@@ -1,0 +1,7 @@
+{
+  "reason": "Open the login page to find the forgot-password link.",
+  "action": {
+    "tool": "click",
+    "ref": "e3"
+  }
+}

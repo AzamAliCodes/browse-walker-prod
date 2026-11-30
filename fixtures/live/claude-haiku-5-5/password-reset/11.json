@@ -1,0 +1,8 @@
+{
+  "reason": "Email is already filled on the shop login page, so fill the Password field with the new password.",
+  "action": {
+    "tool": "fill",
+    "ref": "e7",
+    "value": "{{test.new_password}}"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "reason": "The reset email is open, so I'll click its reset link to open the shop's reset page.",
+  "action": {
+    "tool": "click",
+    "ref": "e3"
+  }
+}

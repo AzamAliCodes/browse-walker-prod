@@ -1,0 +1,7 @@
+{
+  "reason": "Search results are showing; open the first result, Mechanical Keyboard.",
+  "action": {
+    "tool": "click",
+    "ref": "e6"
+  }
+}

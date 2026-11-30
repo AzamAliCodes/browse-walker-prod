@@ -1,0 +1,7 @@
+{
+  "reason": "Credentials are filled on the admin login form, so submit with the Log in button.",
+  "action": {
+    "tool": "click",
+    "ref": "e3"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "reason": "Password was reset; now filling the login Email field with the reset account email.",
+  "action": {
+    "tool": "fill",
+    "ref": "e6",
+    "value": "{{test.reset_email}}"
+  }
+}

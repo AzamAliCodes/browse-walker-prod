@@ -1,0 +1,7 @@
+{
+  "reason": "Email and new password are filled on the login form, so submit it with the Log in button.",
+  "action": {
+    "tool": "click",
+    "ref": "e8"
+  }
+}

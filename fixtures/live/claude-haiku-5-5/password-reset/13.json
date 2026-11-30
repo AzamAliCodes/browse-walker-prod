@@ -1,0 +1,8 @@
+{
+  "reason": "The current page is /account and shows \"Signed in as resetter@mail.local\", so every part of the goal is complete.",
+  "action": {
+    "tool": "done",
+    "status": "pass",
+    "summary": "Requested a password reset for the reset email, opened the reset link from mail, set the new password, and logged in. The shop URL is /account and the page shows \"Signed in as resetter@mail.local\"."
+  }
+}

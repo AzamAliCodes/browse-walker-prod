@@ -1,0 +1,7 @@
+{
+  "reason": "Opening the \"Forgot your password?\" link to start the reset request.",
+  "action": {
+    "tool": "click",
+    "ref": "e9"
+  }
+}

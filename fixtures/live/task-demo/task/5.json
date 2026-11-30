@@ -1,0 +1,7 @@
+{
+  "reason": "Contact form is filled with name, email, and the message \"Gaming Mouse costs $39\"; submitting it now.",
+  "action": {
+    "tool": "click",
+    "ref": "e9"
+  }
+}

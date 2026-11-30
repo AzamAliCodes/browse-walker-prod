@@ -1,0 +1,8 @@
+{
+  "reason": "Sign-up form is visible; fill the email field first with the test email.",
+  "action": {
+    "tool": "fill",
+    "ref": "e6",
+    "value": "{{test.email}}"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "reason": "All parts done: price $39 noted from home Featured list, contact message sent, and it appears in admin Submissions.",
+  "action": {
+    "tool": "done",
+    "status": "pass",
+    "summary": "Gaming Mouse price was taken from the shop home page Featured list ($39); I did not open a product page to confirm it. The contact form was sent with name {{test.name}}, email {{test.email}} and message 'Gaming Mouse costs $39', and it got the 'Thanks, message received' confirmation. Logged into admin with the test admin credentials. The Submissions list shows the message, and it appears twice: one row is from a different test email (walker+r_cdb632@mail.local) and one is from walker+r_13294c@mail.local, which is likely my submission. Both rows contain the same text.",
+    "data": {
+      "product": "Gaming Mouse",
+      "price": 39,
+      "submitted_message": "Gaming Mouse costs $39",
+      "seen_in_admin": true
+    }
+  }
+}

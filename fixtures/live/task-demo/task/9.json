@@ -1,0 +1,7 @@
+{
+  "reason": "Both admin credentials are filled on the login page, so I'll click Log in to reach the submissions list.",
+  "action": {
+    "tool": "click",
+    "ref": "e3"
+  }
+}

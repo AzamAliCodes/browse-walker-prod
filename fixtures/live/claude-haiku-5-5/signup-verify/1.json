@@ -1,0 +1,7 @@
+{
+  "reason": "Start signup by opening the Sign up link on the shop home page.",
+  "action": {
+    "tool": "click",
+    "ref": "e4"
+  }
+}

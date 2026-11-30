@@ -1,0 +1,7 @@
+{
+  "reason": "Home page Featured list shows Gaming Mouse at $39; opening Contact page to send the message.",
+  "action": {
+    "tool": "click",
+    "ref": "e5"
+  }
+}

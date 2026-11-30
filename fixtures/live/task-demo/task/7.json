@@ -1,0 +1,8 @@
+{
+  "reason": "Filling the admin Password field with the admin test password before logging in.",
+  "action": {
+    "tool": "fill",
+    "ref": "e2",
+    "value": "{{test.admin_password}}"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "reason": "The page shows the \"Payment details\" heading, so every part of the goal is complete.",
+  "action": {
+    "tool": "done",
+    "status": "pass",
+    "summary": "Logged in as the test user, used Buy again on a past keyboard order, went through checkout with the test address, and reached the payment step showing the 'Payment details' heading. No payment details were entered."
+  }
+}

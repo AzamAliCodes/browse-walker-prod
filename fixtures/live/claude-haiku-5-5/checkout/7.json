@@ -1,0 +1,8 @@
+{
+  "reason": "Filling the ZIP code field with the test zip.",
+  "action": {
+    "tool": "fill",
+    "ref": "e9",
+    "value": "{{test.zip}}"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "reason": "Filling the admin Username field so I can finish logging in and check the submissions.",
+  "action": {
+    "tool": "fill",
+    "ref": "e1",
+    "value": "{{test.admin_user}}"
+  }
+}

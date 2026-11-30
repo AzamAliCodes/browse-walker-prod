@@ -1,0 +1,7 @@
+{
+  "reason": "Open the verification email from the inbox to find the verify link.",
+  "action": {
+    "tool": "click",
+    "ref": "e3"
+  }
+}

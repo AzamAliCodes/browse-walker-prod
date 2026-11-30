@@ -1,0 +1,8 @@
+{
+  "reason": "Email is filled; next step is entering the password in the Password field (e7).",
+  "action": {
+    "tool": "fill",
+    "ref": "e7",
+    "value": "{{test.password}}"
+  }
+}
