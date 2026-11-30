@@ -1,0 +1,8 @@
+{
+  "reason": "Fill the Email field on the contact form with the email test data.",
+  "action": {
+    "tool": "fill",
+    "ref": "e7",
+    "value": "{{test.email}}"
+  }
+}

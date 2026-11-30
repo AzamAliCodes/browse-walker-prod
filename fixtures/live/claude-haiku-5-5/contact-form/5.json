@@ -1,0 +1,7 @@
+{
+  "reason": "Contact form is filled with name, email, and token message; next step is submitting it.",
+  "action": {
+    "tool": "click",
+    "ref": "e9"
+  }
+}

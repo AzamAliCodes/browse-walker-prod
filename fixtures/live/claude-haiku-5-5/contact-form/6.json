@@ -1,0 +1,7 @@
+{
+  "reason": "Contact form submitted (confirmation shown). Next, switch to the admin site to log in.",
+  "action": {
+    "tool": "switch_site",
+    "site": "admin"
+  }
+}

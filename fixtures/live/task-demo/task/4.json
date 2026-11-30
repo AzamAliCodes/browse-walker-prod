@@ -1,0 +1,8 @@
+{
+  "reason": "Typing the message 'Gaming Mouse costs $39' (price $39 noted from the home page Featured list) into the Message field.",
+  "action": {
+    "tool": "type",
+    "ref": "e8",
+    "text": "Gaming Mouse costs $39"
+  }
+}

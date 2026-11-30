@@ -1,0 +1,8 @@
+{
+  "reason": "Filling the Name field on the contact form (Gaming Mouse price noted as $39 from the home page).",
+  "action": {
+    "tool": "fill",
+    "ref": "e6",
+    "value": "{{test.name}}"
+  }
+}

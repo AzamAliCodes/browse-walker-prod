@@ -1,0 +1,8 @@
+{
+  "reason": "Logout is complete and the home page shows the Log in link at the root URL, so the flow's end condition is met.",
+  "action": {
+    "tool": "done",
+    "status": "pass",
+    "summary": "Logged in with the test user, logged out, and the shop home page (http://localhost:4001/) now shows the 'Log in' link. Note: the step history does not include a check that the account page appeared after login, so that confirmation was not explicitly observed."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "reason": "Enter the name test data into the survey note field, as the goal requires.",
+  "action": {
+    "tool": "fill",
+    "ref": "e1",
+    "value": "{{test.name}}"
+  }
+}

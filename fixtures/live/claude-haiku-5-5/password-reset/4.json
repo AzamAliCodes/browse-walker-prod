@@ -1,0 +1,7 @@
+{
+  "reason": "Reset email field is filled, so submit the form with the Send reset link button.",
+  "action": {
+    "tool": "click",
+    "ref": "e7"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "reason": "Credentials are filled on the login form, so submit it by clicking the Log in button.",
+  "action": {
+    "tool": "click",
+    "ref": "e8"
+  }
+}

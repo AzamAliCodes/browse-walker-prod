@@ -1,0 +1,8 @@
+{
+  "reason": "Next step is to fill the Message textbox (e8) with the unique token so the contact form carries it.",
+  "action": {
+    "tool": "fill",
+    "ref": "e8",
+    "value": "{{test.token}}"
+  }
+}

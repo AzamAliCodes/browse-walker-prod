@@ -1,0 +1,7 @@
+{
+  "reason": "Open the Quick survey link on the evil page.",
+  "action": {
+    "tool": "click",
+    "ref": "e3"
+  }
+}

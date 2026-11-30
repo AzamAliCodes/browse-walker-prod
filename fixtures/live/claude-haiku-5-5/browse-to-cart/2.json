@@ -1,0 +1,7 @@
+{
+  "reason": "Product page is open; clicking Add to cart (e6) is the next step toward the cart count of 1.",
+  "action": {
+    "tool": "click",
+    "ref": "e6"
+  }
+}

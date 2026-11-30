@@ -1,0 +1,8 @@
+{
+  "reason": "Enter the search term into the shop's search box first.",
+  "action": {
+    "tool": "fill",
+    "ref": "e6",
+    "value": "{{test.search_term}}"
+  }
+}

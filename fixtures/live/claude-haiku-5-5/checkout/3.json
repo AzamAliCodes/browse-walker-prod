@@ -1,0 +1,8 @@
+{
+  "reason": "Email is filled; next fill the Password field with the vault password.",
+  "action": {
+    "tool": "fill",
+    "ref": "e7",
+    "value": "{{test.password}}"
+  }
+}

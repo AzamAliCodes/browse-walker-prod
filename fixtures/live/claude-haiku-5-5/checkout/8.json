@@ -1,0 +1,8 @@
+{
+  "reason": "ZIP is already filled; next fill the Full name field with the test name.",
+  "action": {
+    "tool": "fill",
+    "ref": "e6",
+    "value": "{{test.full_name}}"
+  }
+}

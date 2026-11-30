@@ -1,0 +1,7 @@
+{
+  "reason": "Open the verification link in the email to confirm the new account address.",
+  "action": {
+    "tool": "click",
+    "ref": "e3"
+  }
+}

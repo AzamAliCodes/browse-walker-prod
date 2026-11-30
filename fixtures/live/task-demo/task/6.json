@@ -1,0 +1,7 @@
+{
+  "reason": "Contact message sent (\"Gaming Mouse costs $39\", confirmed by \"Thanks, message received\"); switching to admin site to log in and verify the submission.",
+  "action": {
+    "tool": "switch_site",
+    "site": "admin"
+  }
+}

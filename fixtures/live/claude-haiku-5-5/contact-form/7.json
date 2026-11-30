@@ -1,0 +1,8 @@
+{
+  "reason": "On admin login page; filling username with admin user vault key.",
+  "action": {
+    "tool": "fill",
+    "ref": "e1",
+    "value": "{{test.admin_user}}"
+  }
+}

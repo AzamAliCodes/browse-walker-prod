@@ -1,0 +1,7 @@
+{
+  "reason": "Login is confirmed by the account page. Next step is logging out, so I'll click the \"Log out\" button (e4).",
+  "action": {
+    "tool": "click",
+    "ref": "e4"
+  }
+}

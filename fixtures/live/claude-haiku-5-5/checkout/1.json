@@ -1,0 +1,7 @@
+{
+  "reason": "Open the Log in page to start the login flow.",
+  "action": {
+    "tool": "click",
+    "ref": "e3"
+  }
+}

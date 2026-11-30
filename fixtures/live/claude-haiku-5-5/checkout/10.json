@@ -1,0 +1,8 @@
+{
+  "reason": "City field is still empty; filling it with the test city before continuing to payment.",
+  "action": {
+    "tool": "fill",
+    "ref": "e8",
+    "value": "{{test.city}}"
+  }
+}

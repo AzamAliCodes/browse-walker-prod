@@ -1,0 +1,7 @@
+{
+  "reason": "New password is filled, so submit the form with the Set password button.",
+  "action": {
+    "tool": "click",
+    "ref": "e7"
+  }
+}

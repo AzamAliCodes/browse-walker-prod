@@ -1,0 +1,8 @@
+{
+  "reason": "Login form is displayed; fill the email field with the test user email first.",
+  "action": {
+    "tool": "fill",
+    "ref": "e6",
+    "value": "{{test.user_email}}"
+  }
+}

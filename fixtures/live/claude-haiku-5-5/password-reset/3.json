@@ -1,0 +1,8 @@
+{
+  "reason": "Fill the email field on the forgot-password page with the reset email test data.",
+  "action": {
+    "tool": "fill",
+    "ref": "e6",
+    "value": "{{test.reset_email}}"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "reason": "Search term is filled in, so submit it with the Search button.",
+  "action": {
+    "tool": "click",
+    "ref": "e7"
+  }
+}
