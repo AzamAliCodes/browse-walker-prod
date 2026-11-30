@@ -1,0 +1,28 @@
+name: Bug report
+description: Something does not work as documented
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Commands, config snippet (no secrets) and the run id if you have one.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Relevant lines from `browsewalker replay <run-id>` or the report. Check that no secrets are included.
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: OS, Node version, Docker or local, MODEL_PROVIDER.
