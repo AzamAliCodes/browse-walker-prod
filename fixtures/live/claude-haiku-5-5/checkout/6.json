@@ -1,0 +1,7 @@
+{
+  "reason": "Buy again added the keyboard to the cart; clicking Checkout should lead to the payment step.",
+  "action": {
+    "tool": "click",
+    "ref": "e6"
+  }
+}

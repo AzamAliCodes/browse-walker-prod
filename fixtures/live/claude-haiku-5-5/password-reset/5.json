@@ -1,0 +1,7 @@
+{
+  "reason": "Reset link was sent; switching to the mail site to find the reset email.",
+  "action": {
+    "tool": "switch_site",
+    "site": "mail"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "reason": "Username is filled, so enter the admin password in the Password field next.",
+  "action": {
+    "tool": "fill",
+    "ref": "e2",
+    "value": "{{test.admin_password}}"
+  }
+}

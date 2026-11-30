@@ -1,0 +1,7 @@
+{
+  "reason": "Logged in and on the account page; the past keyboard order has a Buy again button (e6), so clicking it advances toward the payment step.",
+  "action": {
+    "tool": "click",
+    "ref": "e6"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "reason": "Open the password reset email addressed to resetter@mail.local.",
+  "action": {
+    "tool": "click",
+    "ref": "e3"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "reason": "Open the Mechanical Keyboard product from the featured list.",
+  "action": {
+    "tool": "click",
+    "ref": "e8"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "reason": "Email and password are filled; next step is submitting the sign-up form via Create account button e8.",
+  "action": {
+    "tool": "click",
+    "ref": "e8"
+  }
+}

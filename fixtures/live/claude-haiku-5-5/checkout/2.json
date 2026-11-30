@@ -1,0 +1,8 @@
+{
+  "reason": "Fill the login email field with the test user email.",
+  "action": {
+    "tool": "fill",
+    "ref": "e6",
+    "value": "{{test.user_email}}"
+  }
+}

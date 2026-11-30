@@ -1,0 +1,7 @@
+{
+  "reason": "Shipping fields are filled with the test address, so clicking \"Continue to payment\" should reach the payment step.",
+  "action": {
+    "tool": "click",
+    "ref": "e10"
+  }
+}

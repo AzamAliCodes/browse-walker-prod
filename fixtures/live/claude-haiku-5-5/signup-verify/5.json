@@ -1,0 +1,7 @@
+{
+  "reason": "Signup is pending verification, so I need to open the mail site to find the verification link.",
+  "action": {
+    "tool": "switch_site",
+    "site": "mail"
+  }
+}

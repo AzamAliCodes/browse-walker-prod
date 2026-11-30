@@ -1,0 +1,8 @@
+{
+  "reason": "Reset page is open; fill the new password field with the vault reference.",
+  "action": {
+    "tool": "fill",
+    "ref": "e6",
+    "value": "{{test.new_password}}"
+  }
+}
